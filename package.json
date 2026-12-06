@@ -123,19 +123,8 @@
     }
   },
   "resolutions": {
-    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.5",
-    "**/@npmcli/arborist/minimatch": "^11.0.5",
-    "**/@npmcli/map-workspaces/minimatch": "^11.0.5",
-    "**/@tufjs/models/minimatch": "^11.0.5",
-    "**/ignore-walk/minimatch": "^11.0.5",
-    "**/libnpmdiff/minimatch": "^11.0.5",
-    "**/npm/minimatch": "^11.0.5",
-    "**/@npmcli/map-workspaces/glob/minimatch": "^11.0.5",
-    "**/@npmcli/package-json/glob/minimatch": "^11.0.5",
-    "**/cacache/glob/minimatch": "^11.0.5",
-    "**/npm/glob/minimatch": "^11.0.5",
-    "**/eslint/minimatch": "^11.0.5",
-    "**/@eslint/config-array/minimatch": "^11.0.5",
-    "**/commitizen/glob/minimatch": "^11.0.5"
+    "minimatch": "^11.0.10",
+    "glob": "^14.0.6",
+    "tar": "^8.1.3"
   }
 }
