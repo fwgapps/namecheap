@@ -1,3 +1,10 @@
+## [2.0.3](https://github.com/fwgapps/[secure]/compare/v2.0.2...v2.0.3) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** resolve dependabot alerts in dev dependencies ([1f42e7c](https://github.com/fwgapps/[secure]/commit/1f42e7ca89cbddbc973035c379073ec6b8cb640a))
+
 ## [2.0.2](https://github.com/fwgapps/[secure]/compare/v2.0.1...v2.0.2) (2026-11-11)
 
 
